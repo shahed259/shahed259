@@ -15,7 +15,7 @@
 - 🌱 Learning software engineering fundamentals alongside my degree
 - 🗣️ Bangla & English
 
-### 🧰 Tech stack
+### 🧰 Tools & technologies I build with
 
 **Languages**
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
