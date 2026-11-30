@@ -52,4 +52,8 @@
 
 ### 📫 Contact
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahed-ahmed-83b900372/)
 [![Email](https://img.shields.io/badge/Email-shahedhsc2024%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:shahedhsc2024@gmail.com)
+[![X](https://img.shields.io/badge/X-@Shahedahmed259-000000?logo=x&logoColor=white)](https://x.com/Shahedahmed259)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/shahed1Ahmed.shahed)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/sha.hed_ahmed/)
