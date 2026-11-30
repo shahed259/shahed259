@@ -10,7 +10,7 @@
 ### 🧑‍💻 About me
 
 - 🎓 BSc in Computer Science & Engineering at **Southeast University** (expected 2029)
-- 💼 Social Media Manager at **[Fahad's Tutorial](https://ft.education)** for 2+ years. I also build the internal tools the team uses, with AI-assisted development.
+- 💼 Social Media Manager at **[Fahad's Tutorial](https://ft.education)**, an EdTech company, for 2+ years. I also build the internal tools the team uses, with AI-assisted development.
 - 🛠️ I like turning repetitive manual work into reliable, well-tested tools
 - 🌱 Learning software engineering fundamentals alongside my degree
 - 🗣️ Bangla & English
@@ -47,7 +47,7 @@
 |---|---|---|
 | **[SSC Academic Feedback Platform](https://github.com/shahed259/academicfeedbackft)** | Mobile-first Bengali feedback system: students rate courses & teachers; admins get dashboards and PDF/Excel reports; data in Google Sheets | React 19, TypeScript, Netlify Functions, Google Sheets API |
 | **[YouTube Auto-Subtitle Bulk Remover Pro](https://github.com/shahed259/youtube-auto-subtitle-remover-pro)** | Chrome extension (Manifest V3) that audits a channel's caption tracks at scale and plans safe, supervised removal | React, TypeScript, IndexedDB, Playwright |
-| **Coaching Management System** *(private, in production)* | Offline coaching-centre management: students, billing, SMS, QR-based gate in/out | JavaScript, TypeScript, MySQL |
+| **FT Offline Campus Management System** *(private, in production)* | Management system for the offline campus of Fahad's Tutorial (EdTech company): students, billing, SMS, QR-based gate in/out | JavaScript, TypeScript, MySQL |
 | **Class Upload Automation** *(private)* | Python automation that uploads class content for the online courses | Python |
 
 ### 📫 Contact
