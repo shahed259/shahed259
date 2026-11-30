@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Md. Shahed Ali 👋</h1>
 
 <p align="center">
-  <b>CSE undergraduate at Southeast University · Building practical tools for education with JavaScript, TypeScript & Python</b><br/>
+  <b>CSE undergraduate at Southeast University · Building real tools for education with AI-assisted development</b><br/>
   📍 Dhaka, Bangladesh
 </p>
 
@@ -10,9 +10,9 @@
 ### 🧑‍💻 About me
 
 - 🎓 BSc in Computer Science & Engineering at **Southeast University** (expected 2029)
-- 💼 Social Media Manager & in-house developer at **[Fahad's Tutorial](https://ft.education)** for 2+ years. I build the software the team runs on every day.
+- 💼 Social Media Manager at **[Fahad's Tutorial](https://ft.education)** for 2+ years. I also build the internal tools the team uses, with AI-assisted development.
 - 🛠️ I like turning repetitive manual work into reliable, well-tested tools
-- 🌱 Looking for **Junior Software Developer** opportunities
+- 🌱 Learning software engineering fundamentals alongside my degree
 - 🗣️ Bangla & English
 
 ### 🧰 Tech stack
@@ -30,12 +30,12 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
 
 **Backend & data**
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![Netlify Functions](https://img.shields.io/badge/Netlify_Functions-00C7B7?logo=netlify&logoColor=white)
 ![Google Sheets API](https://img.shields.io/badge/Google_Sheets_API-34A853?logo=googlesheets&logoColor=white)
 
 **Tools**
+![AI-assisted development](https://img.shields.io/badge/AI--assisted_development-8A2BE2?logo=anthropic&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white)
